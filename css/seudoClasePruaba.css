@@ -1,0 +1,14 @@
+a:hover { 
+     font-weight:bold; 
+     background-color:blue; 
+     color:white; 
+     text-decoration:underline; 
+}
+a:active{ 
+    background-color:yellow; 
+    color:black; 
+}
+
+a:link{ 
+     text-decoration:none; color:red; 
+}

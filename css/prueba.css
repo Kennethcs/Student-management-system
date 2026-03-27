@@ -1,0 +1,21 @@
+p { 
+    color: blue; 
+    font-family: Verdana;
+    size:60px; 
+  }
+
+  hi{
+    color: red;
+  }
+
+  #encabezado {
+    color: green;
+  }
+
+  .encabezado{
+    color: yellow;
+  }
+
+body{
+    text-align: center;
+}

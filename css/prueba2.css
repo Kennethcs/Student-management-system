@@ -1,0 +1,56 @@
+
+body{
+	text-align: center;
+}
+
+.caja {
+	display:block ;
+	background:blue;
+	width: 50%;
+
+}
+
+[ejemplo="cajaInterna"]{
+	display:inline-block;
+	background: red;
+	font-size: 50px;
+	opacity: 0.2;
+}
+
+
+
+
+
+.caja{
+	background:red;
+	height: 200px;
+	width: 200px;
+	transition-property: background;
+	transition-delay: 3s;
+	transition-duration: 1s;  
+ 
+}
+ 
+.container{
+	height: 300px;
+	background:blue;	
+	padding: 30px;
+}
+ 
+.caja {
+	animation-name: dibujo;
+	animation-duration: 3s;
+	position: relative;
+}
+ 
+@keyframes dibujo {
+	from {
+		left:0;
+		background:green;
+	}
+	to {
+		left: 80%;
+		background:pink;
+	}
+}
+}
